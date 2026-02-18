@@ -1,21 +1,29 @@
-# React + Vite
+# Portfólio Responsivo - Eduardo Montin
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este repositório contém o portfólio digital responsivo desenvolvido para o barbeiro **Eduardo Montin**, como parte de um projeto de extensão do curso de Engenharia de Software. 
+ 
+O objetivo é centralizar informações sobre serviços, trabalhos e trajetória, além de oferecer formas práticas de contato via redes sociais e formulário.
 
-Currently, two official plugins are available:
+## ✨ Funcionalidades
+- Design responsivo para desktop, tablet e mobile.
+- Centralização de informações sobre serviços e projetos.
+- Links integrados para redes sociais e formulário de contato.
+- Navegação suave entre seções com **react-scroll**.
+- Ícones personalizados com **react-simple-icons**.
+- Elementos visuais com **react-lucid-heart**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠️ Tecnologias
+- **React** (framework frontend)
+- **react-scroll** (rolagem suave entre seções)
+- **react-simple-icons** (ícones de redes sociais e serviços)
+- **react-lucid-heart** (componentes visuais)
+- **CSS3 / Styled Components** para estilização
 
-## React Compiler
+## 🚀 Como executar
+Clone o repositório e instale as dependências:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-
-## Images References
-
-lading-page background: 
-https://img.freepik.com/fotos-gratis/arranjo-de-ferramentas-para-barbearia_23-2149167446.jpg?t=st=1770857347~exp=1770860947~hmac=946f992a79f9a9291f1fd66670ce9cbbae3977d3f8935be82808b39fa1915a41
+```bash
+git clone git@github.com:GiovanniMontinOFC/portifolioEduardoMontin.git
+cd portifolioEduardoMontin
+npm install
+npm start
