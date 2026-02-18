@@ -15,12 +15,15 @@ export const AboutPageWrapper = styled.div`
     flex-direction: column;
     height: auto;
     margin: 0;
-    padding: 65px 5rem 8rem 5rem;
+    padding: 65px 2rem 3rem 2rem;
     gap: 1.5rem;
+    box-sizing: border-box;
   }
 
   @media (max-width: 480px) {
-    padding: 65px 3rem 5rem 3rem;  }
+    padding: 65px 1.5rem 2rem 1.5rem;
+    box-sizing: border-box;
+  }
 `;
 
 export const AboutTextBox = styled.div`
@@ -33,18 +36,19 @@ export const AboutTextBox = styled.div`
   margin: 0;
 
   @media (max-width: 1024px) {
-    width: 70%;
+    width: 100%;
     text-align: center;
     align-items: center;
     justify-content: center;
-    margin-top: 2rem;
+    margin-top: 0;
+    box-sizing: border-box;
   }
 
   @media (max-width: 480px) {
     width: 100%;
     text-align: center;
+    box-sizing: border-box;
   }
-  
 `;
 
 export const ExpertiseBadge = styled.figcaption`

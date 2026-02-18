@@ -147,6 +147,12 @@ export const SocialLink = styled.a`
   padding: 1rem;
   border-radius: 0.75rem;
   border: 1px solid #3f3f46;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  user-select: none;
+  -webkit-user-select: none;
 
   &:hover {
     border-color: #fe9a00;
@@ -157,9 +163,19 @@ export const SocialLink = styled.a`
     color: #a1a1aa;
     width: 24px;
     height: 24px;
+    transition: color 0.2s;
 
     :hover & {
       color: #fe9a00;
+    }
+  }
+
+  @media (max-width: 480px) {
+    padding: 0.75rem;
+    
+    svg {
+      width: 20px;
+      height: 20px;
     }
   }
 `;

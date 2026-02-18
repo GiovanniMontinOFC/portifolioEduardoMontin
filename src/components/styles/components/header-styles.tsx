@@ -12,10 +12,14 @@ export const HeaderContainer = styled.header`
   z-index: 1000;
   height: 65px;
   box-shadow: 0 3px 4px rgba(43, 43, 43, 0.1);
+  box-sizing: border-box;
+  user-select: none;
+  -webkit-user-select: none;
 
   @media (max-width: 1024px) {
     padding: 1rem;
-    width: 100vw;
+    width: 100%;
+    box-sizing: border-box;
   }
 `;
 

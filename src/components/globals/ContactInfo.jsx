@@ -38,11 +38,11 @@ export default function ContactInfo() {
       <ContactWrapper>
         {/* Informações de contato */}
  
-        <EmptyBox $flexDirection="column"  $alignItems="flex-start" >
+        <EmptyBox $flexDirection="column"  $alignItems="flex-start" style={{ width: "100%", boxSizing: "border-box", padding: "0 1rem" }}>
           <SubTitle $typeStyle="primary" $marginValue="0 0 1.5rem 0">
             Informações de Contato
           </SubTitle>
-          <div style={{ display: "grid", gap: "1rem", width: "100%", padding: "0 1rem 0 0" }}>
+          <div style={{ display: "grid", gap: "1rem", width: "100%" }}>
             {contactInfo.map((info, index) => {
               const Icon = info.icon;
               return (
@@ -61,7 +61,7 @@ export default function ContactInfo() {
         </EmptyBox>
 
 
-        <EmptyBox $flexDirection="column" $alignItems="flex-start" $justifyContent="flex-start" $height="50vh" $paddingValue="2rem 0 0 0" style={{flexWrap: "wrap"}}>
+        <EmptyBox $flexDirection="column" $alignItems="flex-start" $justifyContent="flex-start" $paddingValue="2rem 1rem 0 1rem" style={{ width: "100%", boxSizing: "border-box", height: "auto" }}>
             {/* Atendimento */}
             <InfoBox>
             <SubTitle $typeStyle="primary" $marginValue="0 0 1rem 0">
@@ -77,7 +77,7 @@ export default function ContactInfo() {
             <SubTitle $typeStyle="primary" $marginValue="0 0 1rem 0">
                 Redes Sociais
             </SubTitle>
-           <div style={{ display: "flex", gap: "1rem" }}>
+           <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", justifyContent: "flex-start" }}>
             {socialLinks.map((social, index) => {
               const Icon = social.icon;
               return (

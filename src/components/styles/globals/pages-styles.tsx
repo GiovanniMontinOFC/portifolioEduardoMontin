@@ -30,7 +30,7 @@ export const PageContainer = styled.div<{
   background-repeat: no-repeat;
 
   @media (max-width: 1024px) {
-    padding: 65px 5rem 8rem 5rem;
+    padding: 65px 2rem 3rem 2rem;
     min-height: 100vh;
     height: auto;
     width: 100%;
@@ -40,7 +40,7 @@ export const PageContainer = styled.div<{
   }
 
   @media (max-width: 480px) {
-    padding: 65px 3rem 5rem 3rem;
+    padding: 65px 1.5rem 2rem 1.5rem;
     min-height: 100vh;
     height: auto;
     width: 100%;
