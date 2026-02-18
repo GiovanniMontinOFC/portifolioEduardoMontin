@@ -7,7 +7,23 @@ export const ContactWrapper = styled.div`
   flex-wrap: wrap;
   width: 50%;
   height: AUTO;
+  gap: 2rem;
 
+  @media (max-width: 1024px) {
+    width: 100%;
+    flex-direction: column;
+    gap: 1.5rem;
+    box-sizing: border-box;
+    padding: 2rem 0;
+  }
+
+  @media (max-width: 480px) {
+    width: 100%;
+    flex-direction: column;
+    gap: 1.5rem;
+    box-sizing: border-box;
+    padding: 2rem 0;
+  }
 `;
 
 export const CardForms = styled.div`
@@ -15,7 +31,19 @@ export const CardForms = styled.div`
   border: 1px solid #3f3f46;
   border-radius: 1rem;
   padding: 2rem;
-  width: 85%;
+  width: 100%;
+  max-width: 500px;
+  box-sizing: border-box;
+
+  @media (max-width: 1024px) {
+    width: 100%;
+    padding: 1.5rem;
+  }
+
+  @media (max-width: 480px) {
+    width: 100%;
+    padding: 1rem;
+  }
 `;
 
 export const Label = styled.label`
@@ -151,5 +179,9 @@ export const InfoBox = styled.div`
     color: #a1a1aa;
     display: block;
     margin-top: 1rem;
+  }
+
+  @media (max-width: 1024px) {
+    margin-bottom: 3.5rem;
   }
 `;

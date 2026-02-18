@@ -18,6 +18,26 @@ export const Title = styled.h1<{ $typeStyle?: TypeStyle }>`
       : $typeStyle === "secondary"
       ? "#fe9a00"  
       : "#0a0a0c"};
+  
+  text-align: center;
+
+  @media (max-width: 1024px) {
+    font-size: ${({ $typeStyle }) =>
+      $typeStyle === "primary"
+        ? "2.5rem"
+        : $typeStyle === "secondary"
+        ? "1.8rem"
+        : "1.5rem"};
+  }
+
+  @media (max-width: 480px) {
+    font-size: ${({ $typeStyle }) =>
+      $typeStyle === "primary"
+        ? "1.8rem"
+        : $typeStyle === "secondary"
+        ? "1.3rem"
+        : "1rem"};
+  }
 `;
 
 export const SubTitle = styled.h2<{ $typeStyle?: TypeStyle, $marginValue?: string, $fontWeight?: string, $fontSize?: string }>`
@@ -39,6 +59,29 @@ export const SubTitle = styled.h2<{ $typeStyle?: TypeStyle, $marginValue?: strin
       : "#020202"};
 
   margin: ${({ $marginValue }) => $marginValue ?? "0"};
+  text-align: center;
+
+  @media (max-width: 1024px) {
+    font-size: ${({ $fontSize, $typeStyle }) =>
+      $fontSize
+        ? $fontSize
+        : $typeStyle === "primary"
+        ? "1.2rem"
+        : $typeStyle === "secondary"
+        ? "0.9rem"
+        : "0.4rem"};
+  }
+
+  @media (max-width: 480px) {
+    font-size: ${({ $fontSize, $typeStyle }) =>
+      $fontSize
+        ? $fontSize
+        : $typeStyle === "primary"
+        ? "1rem"
+        : $typeStyle === "secondary"
+        ? "0.8rem"
+        : "0.3rem"};
+  }
 `;
 
 export const Description = styled.p<{ $typeStyle?: TypeStyle, $marginValue?: string, $textAlignValue?: string, $fontSize?: string }>`
@@ -48,6 +91,14 @@ export const Description = styled.p<{ $typeStyle?: TypeStyle, $marginValue?: str
    color: ${({ $typeStyle }) => 
     $typeStyle === "primary" ? "#ffffff" : $typeStyle === "secondary" ? "#fe9a00" : "#b7b7b7"};
    font-size: ${({ $fontSize }) => $fontSize ?? "0.9rem"};
+
+   @media (max-width: 1024px) {
+     font-size: ${({ $fontSize }) => $fontSize ?? "0.8rem"};
+   }
+
+   @media (max-width: 480px) {
+     font-size: ${({ $fontSize }) => $fontSize ?? "0.75rem"};
+   }
 `;
 
 

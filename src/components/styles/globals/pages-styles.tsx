@@ -18,7 +18,7 @@ export const PageContainer = styled.div<{
   height: ${props => props.$height || '100vh'};
   max-width: 100%;
   margin: ${props => props.$marginValue || "0"};
-  padding: ${props => props.$paddingValue || "65px 0 0 0"};
+  padding: ${props => props.$paddingValue || "65px 0 3rem 0"};
   
   background-color: ${({ $typeStyle, $backgroundUrl }) => {
     if ($backgroundUrl) return "transparent";
@@ -28,6 +28,26 @@ export const PageContainer = styled.div<{
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+
+  @media (max-width: 1024px) {
+    padding: 65px 5rem 8rem 5rem;
+    min-height: 100vh;
+    height: auto;
+    width: 100%;
+    flex-direction: column;
+    margin: 0;
+    box-sizing: border-box;
+  }
+
+  @media (max-width: 480px) {
+    padding: 65px 3rem 5rem 3rem;
+    min-height: 100vh;
+    height: auto;
+    width: 100%;
+    flex-direction: column;
+    margin: 0;
+    box-sizing: border-box;
+  }
 `;
 
 export const EmptyBox = styled.span<{ 
@@ -62,4 +82,16 @@ export const Image = styled.img<{ $heightValue?: string }>`
   width: auto;
   border-radius: 20px;
   object-fit: cover;
+
+  @media (max-width: 1024px) {
+    height: 50vh;
+    width: auto;
+    max-width: 100%;
+  }
+
+  @media (max-width: 480px) {
+    height: 35vh;
+    width: auto;
+    max-width: 100%;
+  }
 `;

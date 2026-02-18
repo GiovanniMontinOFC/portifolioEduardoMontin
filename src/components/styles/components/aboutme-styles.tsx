@@ -1,6 +1,52 @@
 // aboutme-styles.ts
 import styled from "styled-components";
 
+export const AboutPageWrapper = styled.div`
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  height: 80vh;
+  padding: 65px 0 65px 0;
+  margin: 55px 100px;
+  gap: 2rem;
+
+  @media (max-width: 1024px) {
+    flex-direction: column;
+    height: auto;
+    margin: 0;
+    padding: 65px 5rem 8rem 5rem;
+    gap: 1.5rem;
+  }
+
+  @media (max-width: 480px) {
+    padding: 65px 3rem 5rem 3rem;  }
+`;
+
+export const AboutTextBox = styled.div`
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+  width: auto;
+  height: auto;
+  margin: 0;
+
+  @media (max-width: 1024px) {
+    width: 70%;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2rem;
+  }
+
+  @media (max-width: 480px) {
+    width: 100%;
+    text-align: center;
+  }
+  
+`;
+
 export const ExpertiseBadge = styled.figcaption`
   position: absolute;
   bottom: -20px;

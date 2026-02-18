@@ -1,6 +1,6 @@
 // AboutMePage.tsx
 import { SubTitle } from "../styles/globals/global-styles";
-import { PageContainer, EmptyBox, ImageWrapper, Image} from "../styles/globals/pages-styles";
+import { ImageWrapper, Image} from "../styles/globals/pages-styles";
 import aboutMeImage from "../../assets/images/aboutme-image.jpg";
 import { Award, Users, Clock, TrendingUp } from "lucide-react";
 import {
@@ -12,6 +12,8 @@ import {
   StatIconWrapper,
   StatValue,
   StatLabel,
+  AboutPageWrapper,
+  AboutTextBox,
 } from "../styles/components/aboutme-styles";
 
 
@@ -25,13 +27,7 @@ function AboutMePage() {
   ];
 
   return (
-    <PageContainer 
-       $flexDirection="row" 
-       $height="80vh" 
-       $paddingValue="65px 0 65px 0" 
-       $marginValue="55px 100px" 
-       style={{ flexWrap: 'nowrap' }}
-    >
+    <AboutPageWrapper>
       {/* Imagem com badge */}
       <ImageWrapper>
         <Image src={aboutMeImage} alt="Imagem de Eduardo Montin" />
@@ -42,13 +38,7 @@ function AboutMePage() {
       </ImageWrapper>
 
       {/* Texto e estatísticas */}
-      <EmptyBox
-        $marginValue="0 4%"
-        $width="auto"
-        $alignItems="flex-start"
-        $flexDirection="column"
-        $height="auto"
-      >
+      <AboutTextBox>
         <SubTitle $typeStyle="secondary" >SOBRE MIM</SubTitle>
         <SubTitle $typeStyle="primary">
           Transformando Estilos, Construindo Confiança
@@ -85,8 +75,8 @@ function AboutMePage() {
             );
           })}
         </StatsGrid>
-      </EmptyBox>
-    </PageContainer>
+      </AboutTextBox>
+    </AboutPageWrapper>
   );
 }
 

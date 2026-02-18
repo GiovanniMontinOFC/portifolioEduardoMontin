@@ -9,10 +9,20 @@ export const ServiceCard = styled.article`
   padding: 2rem;
   text-align: center;
   transition: all 0.3s ease;
+  box-sizing: border-box;
 
   &:hover {
     border-color: #fe9a00;
     background-color: #202022;
+  }
+
+  @media (max-width: 1024px) {
+    flex: 0 0 calc(50% - 1rem);
+  }
+
+  @media (max-width: 480px) {
+    flex: 0 0 100%;
+    padding: 1.5rem;
   }
 `;
 
@@ -47,5 +57,17 @@ export const AdditionalInfoBox = styled.aside`
   border: 1px solid rgba(247, 160, 30, 0.3);
   padding: 2rem;
   text-align: center;
+  width: 90%;
+  box-sizing: border-box;
+
+  @media (max-width: 1024px) {
+    width: 100%;
+    padding: 1.5rem;
+  }
+
+  @media (max-width: 480px) {
+    width: 100%;
+    padding: 1rem;
+  }
 `;
 

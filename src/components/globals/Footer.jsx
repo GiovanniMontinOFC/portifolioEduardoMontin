@@ -26,8 +26,8 @@ function Footer() {
         <FooterGrid>
           {/* Brand */}
           <EmptyBox {...boxProps}>
-            <EmptyBox $justifyContent="flex-start" >
-              <Scissors className="w-6 h-6" color="#fe9a00" style={{ margin: "0 0.5rem 1rem 0"}}/>
+            <EmptyBox $justifyContent="flex-start" $alignItems="center" $flexDirection="row">
+              <Scissors className="w-6 h-6" color="#fe9a00" style={{ margin: "0 0.75rem 0 0", flexShrink: 0 }}/>
               <SubTitle {...subTitleProps}><strong>Eduardo Montin Barbosa</strong></SubTitle>
             </EmptyBox>
             <Description {...textProps}>

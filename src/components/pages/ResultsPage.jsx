@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Button, SubTitle } from "../styles/globals/global-styles";
 import { PageContainer, EmptyBox } from "../styles/globals/pages-styles";
-import { ImagesGrid, ImageWrapper, ImageItem, Overlay } from "../styles/components/results-styles";
+import { ImagesGrid, ImageWrapper, ImageItem, Overlay, CarouselContainer, CarouselTrack, CarouselItem, ResultsTitleBox } from "../styles/components/results-styles";
 
 import corteMaraca from "../../assets/images/results/maraca.jpeg";
 import luzes from "../../assets/images/results/luzes.jpeg";
@@ -15,9 +15,9 @@ function ResultsPage() {
   const [selected, setSelected] = useState("Todos");
 
   const buttonProps = {
-    $marginValue: "1.5rem 0.25rem 0 0.25rem",
-    $heightValue: "2.5rem",
-    $widthValue: "8vw",
+    $marginValue: "0.5rem 0.5rem 0.5rem 0",
+    $heightValue: "2.8rem",
+    $widthValue: "auto",
   };
 
   const buttons = ["Todos", "Cortes", "Barbas", "Degradês", "Coloração", "Tranças"];
@@ -46,13 +46,10 @@ function ResultsPage() {
   const imagesToShow = imagesByCategory[selected] || [];
 
   return (
-    <PageContainer $height="auto" $typeStyle="primary" style={{ flexWrap: "nowrap" }}>
-      <EmptyBox
-        $marginValue="0 4%"
-        $width="50vw"
+    <PageContainer $height="auto" $typeStyle="primary">
+      <ResultsTitleBox
         $justifyContent="space-evenly"
         $flexDirection="column"
-        $height="30vh"
       >
         <SubTitle $typeStyle="secondary">MEU TRABALHO</SubTitle>
         <SubTitle $typeStyle="primary" style={{ fontSize: "2.5rem" }}>
@@ -63,9 +60,9 @@ function ResultsPage() {
           Confira alguns dos meus trabalhos mais recentes. Cada corte é único e
           personalizado para refletir a personalidade do cliente.
         </p>
-      </EmptyBox>
+      </ResultsTitleBox>
 
-      <EmptyBox $marginValue="1rem" $justifyContent="center" $width="auto">
+      <EmptyBox $marginValue="1rem 0 2rem 0" $justifyContent="center" $width="100%" $flexDirection="row" style={{flexWrap: "wrap", gap: "0.5rem"}}>
         {buttons.map((label) => (
           <Button
             key={label}
@@ -75,6 +72,8 @@ function ResultsPage() {
               alignItems: "center",
               display: "inline-flex",
               justifyContent: "center",
+              padding: "0.6rem 1.5rem",
+              fontSize: "0.95rem",
             }}
             onClick={() => setSelected(label)}
           >
@@ -94,6 +93,22 @@ function ResultsPage() {
           </ImageWrapper>
         ))}
       </ImagesGrid>
+
+      <CarouselContainer>
+        <CarouselTrack>
+          {imagesToShow.map((img, index) => (
+            <CarouselItem key={index}>
+              <ImageWrapper>
+                <ImageItem src={img.src} alt={img.title} />
+                <Overlay>
+                  <h3>{img.title}</h3>
+                  <span>{img.category}</span>
+                </Overlay>
+              </ImageWrapper>
+            </CarouselItem>
+          ))}
+        </CarouselTrack>
+      </CarouselContainer>
     </PageContainer>
   );
 }

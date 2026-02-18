@@ -6,7 +6,7 @@ export const TestimonialsGrid = styled.div`
   grid-template-columns: 1fr;
   gap: 2rem;
 
-  @media (min-width: 768px) {
+  @media (min-width: 1025px) {
     grid-template-columns: repeat(3, 1fr);
   }
 `;
